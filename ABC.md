@@ -1,3 +1,3 @@
 ABC
 
-[Link](Test)
+[Link](1. Test)
